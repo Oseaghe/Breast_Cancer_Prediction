@@ -282,13 +282,5 @@ def get_metrics():
         return jsonify({'error': str(e)}), 500
 
 if __name__ == '__main__':
-    print("\n" + "="*60)
-    print("BREAST CANCER PREDICTION WEB APPLICATION")
-    print("="*60)
-    print("\nDISCLAIMER: This system is strictly for educational purposes")
-    print("and must not be presented as a medical diagnostic tool.\n")
-    
-    print("\nStarting Flask server...")
-    print("Open your browser and go to: http://localhost:5000")
-    print("\nPress Ctrl+C to stop the server")
+    print("Starting Flask server...")
     app.run(debug=True, host='127.0.0.1', port=5000)
